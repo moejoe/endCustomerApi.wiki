@@ -15,6 +15,14 @@ Blank fields are included as `code` instead of being ommited.
 All timestamps are returned in ISO 8601 format:
 `YYYY-MM-DDTHH:MM:SSZ`
 
+Current Version
+===============
+
+You can find the current Version of the API specification as swagger file and a browsable version of it here: 
+
+* [swagger file](https://ccaonline-dev.ccaedv.at/endCustomerApi/swagger.json)
+* [browsable version](https://ccaonline-dev.ccaedv.at/swagger-ui/)
+
 Parameters
 ==========
 

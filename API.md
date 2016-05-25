@@ -312,11 +312,6 @@ Invoke-RestMethod -Uri "https://eca.ccaedv.at/endcustomer/api/v0.1/persons?isCom
 HTTP/1.1 400 Bad Request
 ```
 
-
-
-Cross Origin Resource Sharing
-=============================
-
 Multi-Language Support 
 ======================
 
@@ -326,3 +321,7 @@ If the Accept-Language Header is set, the api will return dimensional data trans
 Invoke-RestMethod -Uri "https://eca.ccaedv.at/endcustomer/api/v0.1/persons/42" -Headers @{'Accept-Language'='en-us'}
 ```
 
+Cross Origin Resource Sharing
+=============================
+
+To be defined

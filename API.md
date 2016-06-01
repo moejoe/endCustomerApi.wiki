@@ -10,18 +10,10 @@ Schema
 
 All data is sent and received as JSON.
 
-Blank fields are included as `code` instead of being ommited.
+Blank fields are included as `null` instead of being ommited.
 
 All timestamps are returned in ISO 8601 format:
 `YYYY-MM-DDTHH:MM:SSZ`
-
-Current Version
-===============
-
-You can find the current Version of the API specification as swagger file and a browsable version of it here: 
-
-* [swagger file](https://ccaonline-dev.ccaedv.at/endCustomerApi/swagger.json)
-* [browsable version](https://ccaonline-dev.ccaedv.at/swagger-ui/)
 
 Parameters
 ==========
@@ -320,6 +312,11 @@ Invoke-RestMethod -Uri "https://eca.ccaedv.at/endcustomer/api/v0.1/persons?isCom
 HTTP/1.1 400 Bad Request
 ```
 
+
+
+Cross Origin Resource Sharing
+=============================
+
 Multi-Language Support 
 ======================
 
@@ -328,8 +325,3 @@ If the Accept-Language Header is set, the api will return dimensional data trans
 ```Powershell
 Invoke-RestMethod -Uri "https://eca.ccaedv.at/endcustomer/api/v0.1/persons/42" -Headers @{'Accept-Language'='en-us'}
 ```
-
-Cross Origin Resource Sharing
-=============================
-
-To be defined
